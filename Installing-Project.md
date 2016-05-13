@@ -7,7 +7,7 @@
 > https://github.com/jeremiahC/cite_circle
 
 3. **Place Cite Circle Files in your xampp**
-> place it in this directory <Internal storage>:/xampp/htdocs
+> place it in this directory <_Internal storage_>:\xampp\htdocs
 
 4. **Run apache and mysql server in xampp controller**
 
